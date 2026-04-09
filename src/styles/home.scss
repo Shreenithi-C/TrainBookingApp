@@ -1,0 +1,24 @@
+@import './variables';
+@import './mixins';
+
+.home-page {
+  font-family: $font-stack;
+  color: $text-color;
+  padding-bottom: 4rem; // ensures content stays above footer
+}
+
+.hero-section {
+  position: relative;
+  height: 50vh;
+  z-index: 1; // background image stays behind
+
+  .background-image {
+    background: url("../assets/train-bg.jpg") no-repeat center/cover;
+    height: 100%;
+    position: relative;
+
+    @media (max-width: $breakpoint-sm) {
+      height: 30vh;
+    }
+  }
+}

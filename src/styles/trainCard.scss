@@ -1,0 +1,170 @@
+// @import './variables';
+// @import './mixins';
+
+// .train-card {
+//   @include card-style;
+//   padding: 1rem;
+//   border: 1px solid #ddd;
+//   border-radius: 8px;
+//   background: white;
+//   box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+
+//   h3 {
+//     margin: 0 0 0.5rem;
+//     color: $primary-color;
+//     font-size: 1.1rem;
+//   }
+
+//   p {
+//     margin: 0.25rem 0;
+//     font-size: 0.9rem;
+//     color: $text-color;
+//   }
+
+//   .days {
+//     margin: 0.5rem 0;
+//     display: flex;
+//     gap: 0.25rem;
+
+//     .day {
+//       padding: 0.25rem 0.5rem;
+//       border-radius: 4px;
+//       background: $background-light;
+//       font-size: 0.75rem;
+//       color: $secondary-color;
+//     }
+//   }
+
+//   .fares {
+//     margin: 0.5rem 0;
+//     display: flex;
+//     flex-wrap: wrap;
+//     gap: 0.5rem;
+
+//     span {
+//       background: $background-light;
+//       padding: 0.25rem 0.5rem;
+//       border-radius: 4px;
+//       font-size: 0.8rem;
+//       color: $text-color;
+//     }
+//   }
+
+//   .view-seats-btn {
+//     margin-top: 0.75rem;
+//     padding: 0.5rem 1rem;
+//     background: $primary-color;
+//     color: white;
+//     border: none;
+//     border-radius: 5px;
+//     font-weight: bold;
+//     cursor: pointer;
+
+//     &:hover {
+//       background: $secondary-color;
+//     }
+//   }
+// }
+@import './variables';
+@import './mixins';
+
+.train-card {
+  @include card-style;
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: white;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+
+  h3 {
+    margin: 0 0 0.5rem;
+    color: $primary-color;
+    font-size: 1.1rem;
+    text-align: center;
+  }
+
+  .train-route {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 1rem 0;
+
+    .station {
+      flex: 1;
+      text-align: center;
+
+      .station-name {
+        font-weight: bold;
+        color: $text-color;
+      }
+
+      .station-time {
+        font-size: 0.9rem;
+        color: $secondary-color;
+      }
+    }
+
+    .duration {
+      flex: 1;
+      text-align: center;
+      font-size: 0.9rem;
+      font-weight: bold;
+      color: $text-color;
+    }
+  }
+
+  .days {
+    margin: 0.5rem 0;
+    display: flex;
+    justify-content: center;
+    gap: 0.25rem;
+  }
+
+  .fares {
+  margin: 0.5rem 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+
+  span {
+    background: $background-light;
+    padding: 0.4rem 0.8rem;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    color: $text-color;
+    border: 1px solid #ccc;   // adds a box outline
+    font-weight: 500;         // makes text stand out
+    min-width: 60px;          // ensures consistent box size
+    text-align: center;
+  }
+}
+
+
+  .rating {
+    text-align: center;
+    margin: 0.5rem 0;
+    font-size: 0.9rem;
+    color: $secondary-color;
+  }
+
+  .view-seats-btn {
+    margin-top: 0.75rem;
+    padding: 0.5rem 1rem;
+    background: $primary-color;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+
+    &:hover {
+      background: $secondary-color;
+    }
+  }
+}
+
+

@@ -1,0 +1,27 @@
+// Flexbox center helper
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+// Card shadow + rounded corners
+@mixin card-style {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: $spacing-unit;
+}
+
+// Responsive font sizes
+@mixin responsive-text($size-sm, $size-md, $size-lg) {
+  font-size: $size-sm;
+
+  @media (min-width: $breakpoint-md) {
+    font-size: $size-md;
+  }
+
+  @media (min-width: $breakpoint-lg) {
+    font-size: $size-lg;
+  }
+}

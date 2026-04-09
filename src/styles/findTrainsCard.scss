@@ -1,0 +1,61 @@
+@import './variables';
+@import './mixins';
+
+.find-trains-card {
+  @include card-style;
+  max-width: 500px;
+  margin: -2rem auto 2rem;
+  position: relative;
+  z-index: 2;
+
+  h2 {
+    margin-bottom: $spacing-unit;
+    color: $primary-color;
+    text-align: center;
+  }
+
+  .input-group {
+    @include flex-center;
+    margin-bottom: $spacing-unit;
+    flex-direction: column;
+
+    input, select {
+      width: 100%;
+      padding: 0.75rem;
+      margin: 0.25rem 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-family: $font-stack;
+    }
+
+    .arrow-icon, .calendar-icon {
+      margin: 0.5rem;
+      color: $secondary-color;
+    }
+
+    @media (min-width: $breakpoint-md) {
+      flex-direction: row;
+
+      input, select {
+        flex: 1;
+        margin: 0.25rem;
+      }
+    }
+  }
+
+  .search-btn {
+    display: block;       // makes it a block element
+    margin: 1rem auto 0;  // centers horizontally
+    padding: 0.75rem 2rem;
+    background: $primary-color;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+
+    &:hover {
+      background: $secondary-color;
+    }
+  }
+}

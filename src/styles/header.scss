@@ -1,0 +1,30 @@
+@import './variables';
+@import './mixins';
+
+.header {
+  position: absolute;   // overlay on hero image
+  top: $spacing-unit;
+  left: $spacing-unit;
+  display: flex;
+  flex-direction: column; // stack icon above text
+  align-items: flex-start;
+  color: $primary-color;
+
+  .train-icon {
+    font-size: 3rem;     
+    color: #f9f9f9;
+    margin-bottom: 0.25rem;
+  }
+
+  h1 {
+    @include responsive-text(1.8rem, 2.5rem, 3rem);
+    margin: 0;
+    color: #f9f9f9;
+  }
+
+  h3 {
+    @include responsive-text(1rem, 1.2rem, 1.4rem);
+    margin: 0;
+    color: #f9f9f9;
+  }
+}

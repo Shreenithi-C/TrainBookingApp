@@ -1,0 +1,43 @@
+@import './variables';
+@import './mixins';
+
+.popular-routes {
+  text-align: center;
+  margin: 2rem 0;
+
+  h2 {
+    color: $primary-color;
+    margin-bottom: $spacing-unit;
+  }
+
+  .routes-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: $spacing-unit;
+
+    @media (min-width: $breakpoint-md) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @media (min-width: $breakpoint-lg) {
+      grid-template-columns: repeat(4, 1fr);
+    }
+
+    .route-box {
+      @include card-style;
+      background: $background-light;
+      padding: $spacing-unit;
+      border-radius: 8px;
+      font-weight: bold;
+      color: $text-color;
+      text-align: center;
+      cursor: pointer;
+      transition: background 0.2s ease;
+
+      &:hover {
+        background: $secondary-color;
+        color: white;
+      }
+    }
+  }
+}

@@ -1,0 +1,41 @@
+@import './variables';
+@import './mixins';
+
+.available-trains-page {
+  font-family: $font-stack;
+  color: $text-color;
+  padding: 2rem 1rem 4rem; // bottom padding for footer
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center; // centers content horizontally
+
+  .journey-info {
+    background: $background-light;
+    padding: 1rem;
+    border-bottom: 1px solid #ccc;
+    text-align: center;
+    width: 100%;
+    max-width: 800px; // keeps it centered and not too wide
+
+    h2 {
+      margin: 0;
+      color: $primary-color;
+    }
+
+    p {
+      margin: 0.25rem 0 0;
+      font-size: 0.9rem;
+      color: $secondary-color;
+    }
+  }
+
+  .train-list {
+    margin-top: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    width: 100%;
+    max-width: 800px; // centers the train cards
+  }
+}
